@@ -1,6 +1,5 @@
-# Challenge: Rapid Host‑Based Network Hardening on RHEL with Native Tools
 
-## Executive Summary
+## Background story
 
 A Red Team engagement against one of our financial customer’s **smaller / lower‑tier network segments** demonstrated a successful penetration path. Those systems include a group of **RHEL virtual machines built and operated by another internal team**, with limited documentation and unknown network exposure. While the networking group designs and schedules longer‑term segmentation and perimeter controls, the Blue Team has been tasked with delivering a **time‑boxed, host‑level containment and visibility solution** that can be rolled out quickly and safely.
 
